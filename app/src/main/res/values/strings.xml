@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">UserProfileApp</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="hobbies">Hobbies</string>
+    <string name="reading">Sketching</string>
+    <string name="gaming">Gaming</string>
+    <string name="country">Country</string>
+    <string name="submit">Submit</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="profile_details">Profile Details</string>
+
+
+    <string-array name="countries_array">
+        <item>India</item>
+        <item>USA</item>
+        <item>United Kingdom</item>
+        <item>Canada</item>
+        <item>Australia</item>
+    </string-array>
+
+    <string name="image_touched_toast">Profile image touched!</string>
+    <string name="name_required_toast">Please enter your name</string>
+    <string name="not_specified">Not specified</string>
+    <string name="comma_separator">, </string>
+    <string name="display_name">Name: %1$s</string>
+    <string name="display_gender">Gender: %1$s</string>
+    <string name="display_hobbies">Hobbies: %1$s</string>
+    <string name="display_hobbies_none">Hobbies: None</string>
+    <string name="display_country">Country: %1$s</string>
+    <string name="preview_name">Name: Niyati</string>
+    <string name="preview_gender">Gender: Female</string>
+    <string name="preview_hobbies">Hobbies: Gaming, Sketching</string>
+    <string name="preview_country">Country: India</string>
+
+
+    <string name="confirm_button">Confirm &amp; Continue</string>
+
+    <string name="home_welcome_text">Welcome,</string>
+    <string name="settings_button">Go to Settings</string>
+
+    <string name="settings_title">App Settings</string>
+</resources>
